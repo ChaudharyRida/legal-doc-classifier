@@ -1,0 +1,4 @@
+# Only needed on your own computer for train.py (NOT used by Streamlit Cloud)
+-r requirements.txt
+matplotlib
+datasets

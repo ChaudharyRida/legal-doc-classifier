@@ -1,0 +1,18 @@
+{
+  "best_model": "Logistic Regression",
+  "classes": [
+    "Notice",
+    "Proposed rule",
+    "Rule"
+  ],
+  "n_samples": 667,
+  "dataset": "alea-institute/alea-doc-classify",
+  "task": "fr_doctype",
+  "best_metrics": {
+    "accuracy": 0.9627,
+    "precision_macro": 0.9637,
+    "recall_macro": 0.9625,
+    "f1_macro": 0.9625,
+    "cv_f1_macro_5fold": 0.9531
+  }
+}
